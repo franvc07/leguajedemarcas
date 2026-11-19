@@ -1,11 +1,184 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TechHardware - Catálogo</title>
+<link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    
+
+    <header>
+        <h1>TechHardware</h1>
+        <p>Catálogo y Comparador de Componentes de Última Generación</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#procesadores">Procesadores</a></li>
+            <li><a href="#graficas">Tarjetas Gráficas</a></li>
+            <li><a href="#ram">Memoria RAM</a></li>
+            <li><a href="#almacenamiento">Almacenamiento</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="catalogo">
+
+            <article class="producto" id="procesadores">
+                <figure>
+                    <img src="C:\Users\Alumno\Desktop\Francisco Verges\LENGUAJE DE MARCAS\Actividad 3\procesador.jpg"
+                         alt="Imagen de un procesador">
+                    <figcaption>Procesador de alto rendimiento</figcaption>
+                </figure>
+
+                <div class="contenido">
+                    <h2>Intel Core i9-14900K</h2>
+                    <p class="descripcion">Socket LGA1700 / 5.8 GHz</p>
+
+                    <div class="info">
+                        <span class="estado oferta">Oferta</span>
+                        <p>Actualizado:
+                            <time datetime="2026-03-01">01 Mar 2026</time>
+                        </p>
+                    </div>
+
+                    <details>
+                        <summary>Especificaciones secundarias</summary>
+                        <ul>
+                            <li>24 núcleos</li>
+                            <li>32 hilos</li>
+                            <li>Frecuencia máxima de 5.8 GHz</li>
+                            <li>Compatible con DDR5</li>
+                        </ul>
+                    </details>
+
+                    <div class="botones">
+                        <button class="comprar">Añadir al carrito</button>
+                        <button class="comparar">Comparar</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="producto" id="graficas">
+                <figure>
+                    <img src="C:\Users\Alumno\Desktop\Francisco Verges\LENGUAJE DE MARCAS\Actividad 3\grafica.jpg"
+                         alt="Imagen de una tarjeta gráfica">
+                    <figcaption>GPU para Gaming 4K</figcaption>
+                </figure>
+
+                <div class="contenido">
+                    <h2>NVIDIA RTX 4080 Super</h2>
+                    <p class="descripcion">16 GB GDDR6X</p>
+
+                    <div class="info">
+                        <span class="estado stock">En stock</span>
+                        <p>Actualizado:
+                            <time datetime="2026-02-28">28 Feb 2026</time>
+                        </p>
+                    </div>
+
+                    <details>
+                        <summary>Especificaciones secundarias</summary>
+                        <ul>
+                            <li>16 GB de memoria</li>
+                            <li>Arquitectura Ada Lovelace</li>
+                            <li>Ray Tracing</li>
+                            <li>DLSS 3</li>
+                        </ul>
+                    </details>
+
+                    <div class="botones">
+                        <button class="comprar">Añadir al carrito</button>
+                        <button class="comparar">Comparar</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="producto" id="ram">
+                <figure>
+                    <img src="C:\Users\Alumno\Desktop\Francisco Verges\LENGUAJE DE MARCAS\Actividad 3\ram.jpg"
+                         alt="Imagen de memoria RAM">
+                    <figcaption>Kit Dual Channel 32GB</figcaption>
+                </figure>
+
+                <div class="contenido">
+                    <h2>Corsair Vengeance DDR5</h2>
+                    <p class="descripcion">32GB (2x16GB) 6000MHz</p>
+
+                    <div class="info">
+                        <span class="estado stock">En stock</span>
+                        <p>Actualizado:
+                            <time datetime="2026-02-15">15 Feb 2026</time>
+                        </p>
+                    </div>
+
+                    <details>
+                        <summary>Especificaciones secundarias</summary>
+                        <ul>
+                            <li>32 GB de memoria</li>
+                            <li>DDR5</li>
+                            <li>6000 MHz</li>
+                            <li>Dos módulos de 16 GB</li>
+                        </ul>
+                    </details>
+
+                    <div class="botones">
+                        <button class="comprar">Añadir al carrito</button>
+                        <button class="comparar">Comparar</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="producto" id="almacenamiento">
+                <figure>
+                    <img src="C:\Users\Alumno\Desktop\Francisco Verges\LENGUAJE DE MARCAS\Actividad 3\almacenamiento.jpg"
+                         alt="Imagen de un disco SSD">
+                    <figcaption>SSD de alta velocidad</figcaption>
+                </figure>
+
+                <div class="contenido">
+                    <h2>Samsung 990 PRO 2TB</h2>
+                    <p class="descripcion">SSD NVMe PCIe 4.0</p>
+
+                    <div class="info">
+                        <span class="estado stock">En stock</span>
+                        <p>Actualizado:
+                            <time datetime="2026-02-10">10 Feb 2026</time>
+                        </p>
+                    </div>
+
+                    <details>
+                        <summary>Especificaciones secundarias</summary>
+                        <ul>
+                            <li>2 TB de almacenamiento</li>
+                            <li>PCIe 4.0</li>
+                            <li>Formato M.2</li>
+                            <li>Alta velocidad de lectura</li>
+                        </ul>
+                    </details>
+
+                    <div class="botones">
+                        <button class="comprar">Añadir al carrito</button>
+                        <button class="comparar">Comparar</button>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            <small>&copy; 2026 TechHardware - Catálogo de componentes informáticos</small>
+        </p>
+        <p>
+            <small>Diseñado para la comparación de hardware.</small>
+        </p>
+    </footer>
+
 </body>
 </html>
