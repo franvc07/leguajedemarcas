@@ -1,4 +1,38 @@
+/* Selectores de ID y Clase */
 #ficha-destacada {
-max-width: 400px
-solid: 2px
+max-width: 400px;
+solid 2px;
+border-radius: 25px;
+padding: 70px;
+border: 1px solid #B2AC88;
 }
+.dato-tecnico {
+margin-bottom: 8px;
+padding-left: 50px;
+color: darkblue;
+}
+.btn-comprar{
+color: white;
+background-color: blue;
+text-decoration: none;
+padding: 10px;
+border-radius: 25px;
+display: inline-block;
+}
+/* Pseudoclases (Estados e interacción) */
+.btn-comprar:hover {
+    background-color: gold;
+    font-size: 18px;
+}
+.btn-comprar:active{
+transform: scale(0.95);
+}
+
+.dato-tecnico:first-child {
+font-weight: bold; 
+}
+
+.dato-tecnico:last-child{
+    background-color: chartreuse;
+}
+
