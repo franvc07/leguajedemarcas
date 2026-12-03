@@ -15,8 +15,8 @@ color: darkblue;
 color: white;
 background-color: blue;
 text-decoration: none;
-padding: 10px;
-border-radius: 25px;
+padding: 20px;
+border-radius: 30px;
 display: inline-block;
 }
 /* Pseudoclases (Estados e interacción) */
@@ -36,3 +36,27 @@ font-weight: bold;
     background-color: chartreuse;
 }
 
+input:focus {
+  background-color: rgb(0, 80, 7);
+}
+
+input:checked{
+    accent-color:rgb(255, 0, 119);
+    outline: none;
+}
+/*Pseudoelementos (Contenido generado y partes específicas)*/
+#ficha-destacada::before{
+    content: "🕹️";
+}
+.btn-comprar::after{
+    content:  " [En Stock]" ;
+}
+.dato-tecnico::first-letter{
+     font-size: 200%;
+  font-weight: bold;
+  color: #ff0000
+}
+::selection {
+  color: rgb(217, 255, 0);
+  background: rgb(0, 0, 0);
+}
